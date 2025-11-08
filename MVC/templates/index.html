@@ -1,0 +1,38 @@
+<!-- Tags -->
+ <!-- <NOME> </NOME> -->
+  <!-- <h1>Titulo</h1>
+<p>Hello World!</p>
+<ul>
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+</ul> -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefas</title>
+</head>
+<body>
+    <h1>Minha Lista de Tarefas</h1>
+
+    <form method="POST">
+
+       <label>Nova Tarefa:</label>
+       <input type="text" name="tarefa" required>
+       <button type="submit">Adicionar</button>
+
+    </form>
+
+
+
+    <h2>Tarefas Atuais:</h2>
+
+    <ul>
+       {% for tarefa in tarefas %}
+          <li> {{ tarefa }} </li>
+       {% endfor %}
+    </ul>
+
+</body>
+</html>
